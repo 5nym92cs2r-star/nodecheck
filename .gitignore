@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/assets/
+/assets/*
+!/assets/logo.svg
+!/assets/banner.svg
+!/assets/website-preview.jpg
